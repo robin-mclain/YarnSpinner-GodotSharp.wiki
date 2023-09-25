@@ -1,4 +1,4 @@
-## Asynchronous Programming in C#
+# Introduction
 
 If you're coming to Godot from Unity, you may be used to Unity's coroutine system using `IEnumerator` methods and `yield` statements. Similar functionality in Godot can be achieved using `aysnc` and `await` operators along with methods that return `Task` or `Task<T>`. If you're unfamiliar with these patterns, it may be helpful to refer to some of the following sources:
 
@@ -6,7 +6,7 @@ If you're coming to Godot from Unity, you may be used to Unity's coroutine syste
 - [Task-based asynchronous programming (MSDN)](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/task-based-asynchronous-programming)
 - [How to: Cancel a Task and Its Children (MSDN)](https://learn.microsoft.com/en-us/dotnet/standard/parallel-programming/how-to-cancel-a-task-and-its-children)
 
-### Deferred Operations in Godot
+# Deferred Operations in Godot
 
 > ⚠️ IMPORTANT
 >
@@ -46,7 +46,7 @@ label.SetDeferred(RichTextLabel.PropertyName.VisibleCharacters, -1);
 
 ```
 
-### Example Script Using async / await
+# Example Script Using async / await
 
 This script uses a combination of `async` and `await`, `Task` methods, and Godot's `SetDeferred` method to set a `RichTextLabel`'s text and animate it in via a typewriter-style effect. It is a simplified version of what can be found in the `LineView` script included in this plugin.
 
